@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - Los Cachorros de Madrid</title>
+    <link rel="stylesheet" href="imag/estilos.css">
+</head>
+<body>
+    <!-- Navegación Principal -->
+    <nav class="navegacionPrincipal">
+        <div class="logoRestaurante">Los Cachorros de Madrid</div>
+        <ul class="menuNavegacion">
+            <li><a href="portada.html">Inicio</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="formulario.html">Reservas</a></li>
+            <li><a href="contactos.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sección Menú -->
+    <section class="seccionMenu">
+        <div class="contenedorSeccion">
+            <h2 class="tituloSeccion">Nuestro Menú</h2>
+            
+            <!-- Categorías -->
+            <div class="categoriasMenu">
+                <button class="botonCategoria active" data-categoria="entrantes">Entrantes</button>
+                <button class="botonCategoria" data-categoria="principales">Principales</button>
+                <button class="botonCategoria" data-categoria="postres">Postres</button>
+            </div>
+
+            <!-- Grid de Platos -->
+            <div class="gridMenu">
+                <!-- Entrantes -->
+                <div class="tarjetaMenu categoria-entrantes">
+                    <img src="imag/entrantes.webp" alt="Entrantes" class="imagenMenu">
+                    <div class="contenidoMenu">
+                        <h3 class="tituloMenu">Selección de Entrantes</h3>
+                        <p class="descripcionMenu">Variedad de aperitivos tradicionales con un toque moderno.</p>
+                        <span class="precioMenu">18.00 €</span>
+                    </div>
+                </div>
+                <div class="tarjetaMenu categoria-entrantes">
+                    <img src="imag/croquetas.JPG" alt="Croquetas" class="imagenMenu">
+                    <div class="contenidoMenu">
+                        <h3 class="tituloMenu">Croquetas Caseras</h3>
+                        <p class="descripcionMenu">Croquetas de jamón ibérico con salsa alioli.</p>
+                        <span class="precioMenu">12.00 €</span>
+                    </div>
+                </div>
+                <div class="tarjetaMenu categoria-entrantes">
+                    <img src="imag/raciones.webp" alt="Raciones" class="imagenMenu">
+                    <div class="contenidoMenu">
+                        <h3 class="tituloMenu">Raciones Compartidas</h3>
+                        <p class="descripcionMenu">Perfectas para compartir en familia o amigos.</p>
+                        <span class="precioMenu">22.00 €</span>
+                    </div>
+                </div>
+
+                <!-- Principales -->
+                <div class="tarjetaMenu categoria-principales">
+                    <img src="imag/burguer.jpg" alt="Hamburguesa" class="imagenMenu">
+                    <div class="contenidoMenu">
+                        <h3 class="tituloMenu">Hamburguesa Premium</h3>
+                        <p class="descripcionMenu">Carne de primera con ingredientes seleccionados.</p>
+                        <span class="precioMenu">16.00 €</span>
+                    </div>
+                </div>
+                <div class="tarjetaMenu categoria-principales">
+                    <img src="imag/pizza.jpg" alt="Pizza" class="imagenMenu">
+                    <div class="contenidoMenu">
+                        <h3 class="tituloMenu">Pizza Artesanal</h3>
+                        <p class="descripcionMenu">Masa madre propia con ingredientes frescos.</p>
+                        <span class="precioMenu">14.00 €</span>
+                    </div>
+                </div>
+                <div class="tarjetaMenu categoria-principales">
+                    <img src="imag/bocatas.jpg" alt="Bocadillo" class="imagenMenu">
+                    <div class="contenidoMenu">
+                        <h3 class="tituloMenu">Bocadillo de Lomo</h3>
+                        <p class="descripcionMenu">Lomo de cerdo con pimientos asados.</p>
+                        <span class="precioMenu">10.00 €</span>
+                    </div>
+                </div>
+                <div class="tarjetaMenu categoria-principales">
+                    <img src="imag/jamon_iberico.jpeg" alt="Jamón" class="imagenMenu">
+                    <div class="contenidoMenu">
+                        <h3 class="tituloMenu">Jamón Ibérico</h3>
+                        <p class="descripcionMenu">Jamón de bellota 100% ibérico de máxima calidad.</p>
+                        <span class="precioMenu">28.00 €</span>
+                    </div>
+                </div>
+
+                <!-- Postres -->
+                <div class="tarjetaMenu categoria-postres">
+                    <img src="imag/tartas.JPG" alt="Postre" class="imagenMenu">
+                    <div class="contenidoMenu">
+                        <h3 class="tituloMenu">Postre Especial</h3>
+                        <p class="descripcionMenu">Postre de la casa con chocolate artesanal.</p>
+                        <span class="precioMenu">9.00 €</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Acceso a Datos XML -->
+    <section class="seccionDatosXml">
+        <div class="contenedorSeccion">
+            <h2 class="tituloSeccion">Datos del Restaurante</h2>
+            <p class="textoDatosXml">Accede a la información estructurada de nuestro restaurante en formato XML validado.</p>
+            <div class="botonesDatosXml">
+                <a href="pedidos.xml" class="botonXml" target="_blank">Ver Pedidos XML</a>
+                <a href="pedidos.xsd" class="botonXsd" target="_blank">Ver Esquema XSD</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="piePagina">
+        <p class="textoFooter">© 2026 <span>Los Cachorros de Madrid</span> - Restaurante de lujo</p>
+    </footer>
+</body>
+</html>

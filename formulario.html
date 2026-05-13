@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas - Los Cachorros de Madrid</title>
+    <link rel="stylesheet" href="imag/estilos.css">
+</head>
+<body>
+    <!-- Navegación Principal -->
+    <nav class="navegacionPrincipal">
+        <div class="logoRestaurante">Los Cachorros de Madrid</div>
+        <ul class="menuNavegacion">
+            <li><a href="portada.html">Inicio</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="formulario.html">Reservas</a></li>
+            <li><a href="contactos.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sección Formulario de Reservas -->
+    <section class="seccionFormulario">
+        <div class="contenedorSeccion">
+            <h2 class="tituloSeccion">Reserva tu Mesa</h2>
+            
+            <div class="contenedorFormulario">
+                <form id="formularioReserva" action="#" method="POST">
+                    <div class="grupoFormulario">
+                        <label for="nombreCompleto" class="etiquetaFormulario">Nombre Completo</label>
+                        <input type="text" id="nombreCompleto" name="nombreCompleto" class="inputFormulario" placeholder="Ingresa tu nombre" required>
+                    </div>
+
+                    <div class="grupoFormulario">
+                        <label for="correoElectronico" class="etiquetaFormulario">Correo Electrónico</label>
+                        <input type="email" id="correoElectronico" name="correoElectronico" class="inputFormulario" placeholder="tu@email.com" required>
+                    </div>
+
+                    <div class="grupoFormulario">
+                        <label for="telefonoContacto" class="etiquetaFormulario">Teléfono de Contacto</label>
+                        <input type="tel" id="telefonoContacto" name="telefonoContacto" class="inputFormulario" placeholder="+34 000 000 000" required>
+                    </div>
+
+                    <div class="grupoFormulario">
+                        <label for="fechaReserva" class="etiquetaFormulario">Fecha de Reserva</label>
+                        <input type="date" id="fechaReserva" name="fechaReserva" class="inputFormulario" min="" required>
+                    </div>
+
+                    <div class="grupoFormulario">
+                        <label for="horaReserva" class="etiquetaFormulario">Hora de Reserva</label>
+                        <input type="time" id="horaReserva" name="horaReserva" class="inputFormulario" min="12:00" max="23:00" required>
+                    </div>
+
+                    <div class="grupoFormulario">
+                        <label for="numeroComensales" class="etiquetaFormulario">Número de Comensales</label>
+                        <input type="number" id="numeroComensales" name="numeroComensales" class="inputFormulario" min="1" max="20" placeholder="Número de personas" required>
+                    </div>
+
+                    <div class="grupoFormulario">
+                        <label for="observacionesReserva" class="etiquetaFormulario">Observaciones</label>
+                        <textarea id="observacionesReserva" name="observacionesReserva" class="textareaFormulario" placeholder="Alergias, preferencias, ocasiones especiales..."></textarea>
+                    </div>
+
+                    <button type="submit" class="botonEnviar">Confirmar Reserva</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Acceso a Datos XML -->
+    <section class="seccionDatosXml">
+        <div class="contenedorSeccion">
+            <h2 class="tituloSeccion">Datos del Restaurante</h2>
+            <p class="textoDatosXml">Accede a la información estructurada de nuestro restaurante en formato XML validado.</p>
+            <div class="botonesDatosXml">
+                <a href="pedidos.xml" class="botonXml" target="_blank">Ver Pedidos XML</a>
+                <a href="pedidos.xsd" class="botonXsd" target="_blank">Ver Esquema XSD</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="piePagina">
+        <p class="textoFooter">© 2026 <span>Los Cachorros de Madrid</span> - Restaurante de lujo</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,659 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --colorPrimario: #1a1a1a;
+    --colorSecundario: #2d2d2d;
+    --colorAcento: #c9a227;
+    --colorAcentoClaro: #e8c547;
+    --colorTexto: #f5f5f5;
+    --colorTextoSecundario: #b3b3b3;
+    --colorFondo: #0d0d0d;
+    --colorTarjeta: #1f1f1f;
+    --sombra: 0 4px 20px rgba(0, 0, 0, 0.5);
+    --transicion: all 0.3s ease;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--colorFondo);
+    color: var(--colorTexto);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transicion);
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ========================================
+   NAVEGACIÓN
+   ======================================== */
+
+.navegacionPrincipal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: rgba(13, 13, 13, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(201, 162, 39, 0.3);
+}
+
+.logoRestaurante {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--colorAcento);
+    letter-spacing: 2px;
+}
+
+.menuNavegacion {
+    display: flex;
+    gap: 2rem;
+}
+
+.menuNavegacion a {
+    color: var(--colorTexto);
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    position: relative;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+}
+
+.menuNavegacion a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: var(--colorAcento);
+    transition: var(--transicion);
+    transform: translateX(-50%);
+}
+
+.menuNavegacion a:hover {
+    color: var(--colorAcento);
+}
+
+.menuNavegacion a:hover::after {
+    width: 80%;
+}
+
+/* ========================================
+   HERO SECTION (PORTADA)
+   ======================================== */
+
+.heroPrincipal {
+    position: relative;
+    overflow: hidden;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: url('../imag/entrantes.webp') center/cover no-repeat;
+    padding: 2rem;
+}
+
+.heroPrincipal::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0.55) 50%, rgba(0, 0, 0, 0.75) 100%);
+    z-index: 0;
+}
+
+.contenidoHero {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+}
+
+/* ========================================
+   HISTORIA DEL RESTAURANTE
+   ======================================== */
+
+.seccionHistoria {
+    padding: 6rem 2rem;
+    background: linear-gradient(180deg, rgba(13, 13, 13, 1) 0%, rgba(25, 25, 25, 1) 100%);
+}
+
+.historiaGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.historiaTexto {
+    color: var(--colorTexto);
+}
+
+.subtituloSecundario {
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: var(--colorAcentoClaro);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.textoHistoria {
+    margin-top: 1rem;
+    color: var(--colorTextoSecundario);
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.historiaImagenes {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr;
+    gap: 1rem;
+    align-items: stretch;
+}
+
+.imagenHistoria {
+    overflow: hidden;
+    border-radius: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    min-height: 360px;
+}
+
+.imagenHistoriaGrande {
+    min-height: 520px;
+}
+
+.imagenHistoriaLogo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.imagenHistoria img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.imagenHistoriaGrande img {
+    object-fit: contain;
+    background: rgba(0, 0, 0, 0.06);
+}
+
+.imagenHistoriaLogo img {
+    object-fit: contain;
+    object-position: center;
+    width: 100%;
+    height: 100%;
+}
+
+.imagenHistoria:hover img {
+    transform: scale(1.05);
+}
+
+@media (max-width: 920px) {
+    .historiaGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .historiaImagenes {
+        grid-template-columns: 1fr;
+    }
+}
+
+.tituloPrincipal {
+    font-size: 4rem;
+    font-weight: 300;
+    margin-bottom: 1rem;
+    color: var(--colorAcento);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    text-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+.subtituloPrincipal {
+    font-size: 1.5rem;
+    color: var(--colorTextoSecundario);
+    margin-bottom: 2rem;
+    font-weight: 300;
+    text-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+.botonReservar {
+    display: inline-block;
+    padding: 1rem 3rem;
+    background: var(--colorAcento);
+    color: var(--colorPrimario);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: 2px solid var(--colorAcento);
+    box-shadow: 0 14px 30px rgba(201, 162, 39, 0.2);
+    transition: var(--transicion);
+}
+
+.botonReservar:hover {
+    background: transparent;
+    color: var(--colorAcento);
+}
+
+/* ========================================
+   SECCIÓN INFORMATIVA
+   ======================================== */
+
+.seccionInformativa {
+    padding: 5rem 2rem;
+    background: var(--colorPrimario);
+}
+
+.contenedorSeccion {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tituloSeccion {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--colorAcento);
+    margin-bottom: 3rem;
+    letter-spacing: 3px;
+}
+
+.tarjetasFeatures {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.tarjetaFeature {
+    background: var(--colorTarjeta);
+    padding: 2rem;
+    text-align: center;
+    border: 1px solid rgba(201, 162, 39, 0.2);
+    transition: var(--transicion);
+}
+
+.tarjetaFeature:hover {
+    transform: translateY(-10px);
+    border-color: var(--colorAcento);
+    box-shadow: var(--sombra);
+}
+
+.iconoFeature {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.tituloFeature {
+    font-size: 1.3rem;
+    color: var(--colorAcento);
+    margin-bottom: 1rem;
+}
+
+.textoFeature {
+    color: var(--colorTextoSecundario);
+}
+
+/* ========================================
+   MENÚ DEL RESTAURANTE
+   ======================================== */
+
+.seccionMenu {
+    padding: 6rem 2rem 5rem;
+    background: var(--colorPrimario);
+}
+
+.categoriasMenu {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.botonCategoria {
+    padding: 0.8rem 2rem;
+    background: transparent;
+    border: 1px solid var(--colorAcento);
+    color: var(--colorAcento);
+    cursor: pointer;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: var(--transicion);
+}
+
+.botonCategoria:hover,
+.botonCategoria.active {
+    background: var(--colorAcento);
+    color: var(--colorPrimario);
+}
+
+.gridMenu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tarjetaMenu {
+    background: var(--colorTarjeta);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: var(--transicion);
+}
+
+.tarjetaMenu:hover {
+    transform: scale(1.02);
+    box-shadow: var(--sombra);
+}
+
+.imagenMenu {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.contenidoMenu {
+    padding: 1.5rem;
+}
+
+.tituloMenu {
+    font-size: 1.2rem;
+    color: var(--colorAcento);
+    margin-bottom: 0.5rem;
+}
+
+.descripcionMenu {
+    color: var(--colorTextoSecundario);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.precioMenu {
+    font-size: 1.3rem;
+    color: var(--colorAcentoClaro);
+    font-weight: 600;
+}
+
+/* ========================================
+   FORMULARIO DE RESERVAS
+   ======================================== */
+
+.seccionFormulario {
+    padding: 6rem 2rem 5rem;
+    background: var(--colorPrimario);
+    min-height: 100vh;
+}
+
+.contenedorFormulario {
+    max-width: 700px;
+    margin: 0 auto;
+    background: var(--colorTarjeta);
+    padding: 3rem;
+    border-radius: 8px;
+    border: 1px solid rgba(201, 162, 39, 0.3);
+}
+
+.grupoFormulario {
+    margin-bottom: 1.5rem;
+}
+
+.etiquetaFormulario {
+    display: block;
+    color: var(--colorAcento);
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+}
+
+.inputFormulario,
+.textareaFormulario {
+    width: 100%;
+    padding: 1rem;
+    background: var(--colorSecundario);
+    border: 1px solid rgba(201, 162, 39, 0.3);
+    color: var(--colorTexto);
+    font-size: 1rem;
+    border-radius: 4px;
+    transition: var(--transicion);
+}
+
+.inputFormulario:focus,
+.textareaFormulario:focus {
+    outline: none;
+    border-color: var(--colorAcento);
+    box-shadow: 0 0 10px rgba(201, 162, 39, 0.3);
+}
+
+.textareaFormulario {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.botonEnviar {
+    width: 100%;
+    padding: 1rem;
+    background: var(--colorAcento);
+    border: none;
+    color: var(--colorPrimario);
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: var(--transicion);
+    border-radius: 4px;
+}
+
+.botonEnviar:hover {
+    background: var(--colorAcentoClaro);
+}
+
+/* ========================================
+   CONTACTO
+   ======================================== */
+
+.seccionContacto {
+    padding: 6rem 2rem 5rem;
+    background: var(--colorPrimario);
+    min-height: 100vh;
+}
+
+.gridContacto {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.informacionContacto {
+    background: var(--colorTarjeta);
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid rgba(201, 162, 39, 0.3);
+}
+
+.tituloInformacion {
+    font-size: 1.5rem;
+    color: var(--colorAcento);
+    margin-bottom: 1.5rem;
+}
+
+.itemContacto {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.iconoContacto {
+    font-size: 1.5rem;
+    color: var(--colorAcento);
+    min-width: 30px;
+}
+
+.textoContacto {
+    color: var(--colorTextoSecundario);
+}
+
+.textoContacto strong {
+    color: var(--colorTexto);
+}
+
+.mapaUbicacion {
+    background: var(--colorTarjeta);
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid rgba(201, 162, 39, 0.3);
+}
+
+.mapaPlaceholder {
+    width: 100%;
+    height: 300px;
+    background: var(--colorSecundario);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--colorTextoSecundario);
+    border-radius: 4px;
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+
+.piePagina {
+    background: var(--colorPrimario);
+    padding: 2rem;
+    text-align: center;
+    border-top: 1px solid rgba(201, 162, 39, 0.3);
+}
+
+.textoFooter {
+    color: var(--colorTextoSecundario);
+    font-size: 0.9rem;
+}
+
+.textoFooter span {
+    color: var(--colorAcento);
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+
+@media (max-width: 768px) {
+    .navegacionPrincipal {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .menuNavegacion {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .tituloPrincipal {
+        font-size: 2.5rem;
+    }
+
+    .subtituloPrincipal {
+        font-size: 1.1rem;
+    }
+
+    .contenedorFormulario {
+        padding: 2rem 1.5rem;
+    }
+
+    .tarjetasFeatures {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   SECCIÓN DATOS XML
+   ======================================== */
+
+.seccionDatosXml {
+    padding: 5rem 2rem;
+    background: var(--colorSecundario);
+}
+
+.textoDatosXml {
+    text-align: center;
+    color: var(--colorTextoSecundario);
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+.botonesDatosXml {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.botonXml,
+.botonXsd {
+    padding: 1rem 2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: var(--transicion);
+}
+
+.botonXml {
+    background: var(--colorAcento);
+    color: var(--colorPrimario);
+    border: 2px solid var(--colorAcento);
+}
+
+.botonXml:hover {
+    background: transparent;
+    color: var(--colorAcento);
+}
+
+.botonXsd {
+    background: transparent;
+    color: var(--colorAcento);
+    border: 2px solid var(--colorAcento);
+}
+
+.botonXsd:hover {
+    background: var(--colorAcento);
+    color: var(--colorPrimario);
+}

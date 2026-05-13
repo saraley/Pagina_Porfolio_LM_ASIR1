@@ -1,0 +1,89 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ========================================
+     ESQUEMA XSD - Pedidos del Restaurante
+     Valida la estructura del archivo pedidos.xml
+     ======================================== -->
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+    <xsd:element name="pedidos">
+        <xsd:complexType>
+            <xsd:sequence>
+                <xsd:element name="pedido" maxOccurs="6">
+                    <xsd:complexType>
+                        <xsd:sequence>
+                            <xsd:element name="fecha" type="xsd:date"/>
+                            <xsd:element name="hora" type="xsd:time"/>
+                            <xsd:element name="mesa">
+                                <xsd:complexType>
+                                    <xsd:attribute name="numero" type="xsd:integer" use="required"/>
+                                </xsd:complexType>
+                            </xsd:element>
+                            <xsd:element name="cliente">
+                                <xsd:complexType>
+                                    <xsd:sequence>
+                                        <xsd:element name="id_cliente" type="xsd:integer"/>
+                                        <xsd:element name="nombre" type="xsd:string"/>
+                                        <xsd:element name="telefono" type="xsd:string"/>
+                                    </xsd:sequence>
+                                </xsd:complexType>
+                            </xsd:element>
+                            <xsd:element name="empleado">
+                                <xsd:complexType>
+                                    <xsd:sequence>
+                                        <xsd:element name="id_empleado" type="xsd:integer"/>
+                                        <xsd:element name="nombre" type="xsd:string"/>
+                                        <xsd:element name="rol" type="xsd:string"/>
+                                    </xsd:sequence>
+                                </xsd:complexType>
+                            </xsd:element>
+                            <xsd:element name="lineas">
+                                <xsd:complexType>
+                                    <xsd:sequence>
+                                        <xsd:element name="linea" maxOccurs="unbounded">
+                                            <xsd:complexType>
+                                                <xsd:sequence>
+                                                    <xsd:element name="id_plato" type="xsd:integer"/>
+                                                    <xsd:element name="nombre" type="xsd:string"/>
+                                                    <xsd:element name="cantidad" type="xsd:integer"/>
+                                                    <xsd:element name="precio_unitario" type="xsd:decimal"/>
+                                                </xsd:sequence>
+                                            </xsd:complexType>
+                                        </xsd:element>
+                                    </xsd:sequence>
+                                </xsd:complexType>
+                            </xsd:element>
+                        </xsd:sequence>
+                        <xsd:attribute name="id" type="xsd:string" use="required"/>
+                    </xsd:complexType>
+                </xsd:element>
+                
+                <!-- Resumen -->
+                <xsd:element name="resumen" minOccurs="0">
+                    <xsd:complexType>
+                        <xsd:sequence>
+                            <xsd:element name="total_pedidos" type="xsd:integer"/>
+                            <xsd:element name="fecha_inicio" type="xsd:date"/>
+                            <xsd:element name="fecha_fin" type="xsd:date"/>
+                            <xsd:element name="ingresos_totales" type="xsd:decimal"/>
+                            <xsd:element name="ticket_medio" type="xsd:decimal"/>
+                            <xsd:element name="pedidos_dia">
+                                <xsd:complexType>
+                                    <xsd:sequence>
+                                        <xsd:element name="dia" maxOccurs="unbounded">
+                                            <xsd:complexType>
+                                                <xsd:attribute name="fecha" type="xsd:date" use="required"/>
+                                                <xsd:attribute name="pedidos" type="xsd:integer" use="required"/>
+                                            </xsd:complexType>
+                                        </xsd:element>
+                                    </xsd:sequence>
+                                </xsd:complexType>
+                            </xsd:element>
+                        </xsd:sequence>
+                    </xsd:complexType>
+                </xsd:element>
+            </xsd:sequence>
+        </xsd:complexType>
+    </xsd:element>
+
+</:schema>

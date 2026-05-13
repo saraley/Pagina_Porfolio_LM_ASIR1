@@ -1,0 +1,232 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ========================================
+     PEDIDOS DEL RESTAURANTE - Los Cachorros de Madrid
+     Archivo XML validado contra pedidos.xsd
+     ======================================== -->
+<pedidos>
+    <!-- Pedido 001 -->
+    <pedido id="P001">
+        <fecha>2026-04-21</fecha>
+        <hora>20:45</hora>
+        <mesa numero="3"/>
+        <cliente>
+            <id_cliente>1</id_cliente>
+            <nombre>Juan Perez</nombre>
+            <telefono>600123456</telefono>
+        </clinte>
+        <empleado>
+            <id_empleado>4</id_empleado>
+            <nombre>Carlos Gómez</nombre>
+            <rol>Camarero</rol>
+        </empleado>
+        <lineas>
+            <linea>
+                <id_plato>12</id_plato>
+                <nombre>Tarta de queso</nombre>
+                <cantidad>2</cantidad>
+                <precio_unitario>5.50</precio_unitario>
+            </linea>
+            <linea>
+                <id_plato>5</id_plato>
+                <nombre>Solomillo</nombre>
+                <cantidad>1</cantidad>
+                <precio_unitario>18.90</precio_unitario>
+            </linea>
+        </lineas>
+    </pedido>
+
+    <!-- Pedido 002 -->
+    <pedido id="P002">
+        <fecha>2026-04-21</fecha>
+        <hora>21:10</hora>
+        <mesa numero="1"/>
+        <cliente>
+            <id_cliente>2</id_cliente>
+            <nombre>Ana López</nombre>
+            <telefono>611987654</telefono>
+        </cliente>
+        <empleado>
+            <id_empleado>3</id_empleado>
+            <nombre>Laura Ruiz</nombre>
+            <rol>Cocinera</rol>
+        </empleado>
+        <lineas>
+            <linea>
+                <id_plato>2</id_plato>
+                <nombre>Ensalada César</nombre>
+                <cantidad>1</cantidad>
+                <precio_unitario>8.50</precio_unitario>
+            </linea>
+        </lineas>
+    </pedido>
+
+    <!-- Pedido 003 -->
+    <pedido id="P003">
+        <fecha>2026-04-22</fecha>
+        <hora>13:30</hora>
+        <mesa numero="7"/>
+        <cliente>
+            <id_cliente>3</id_cliente>
+            <nombre>Miguel Sánchez</nombre>
+            <telefono>622345678</telefono>
+        </cliente>
+        <empleado>
+            <id_empleado>5</id_empleado>
+            <nombre>María Torres</nombre>
+            <rol>Camarero</rol>
+        </empleado>
+        <lineas>
+            <linea>
+                <id_plato>8</id_plato>
+                <nombre>Hamburguesa completa</nombre>
+                <cantidad>2</cantidad>
+                <precio_unitario>12.00</precio_unitario>
+            </linea>
+            <linea>
+                <id_plato>9</id_plato>
+                <nombre>Pizza Margarita</nombre>
+                <cantidad>1</cantidad>
+                <precio_unitario>10.50</precio_unitario>
+            </linea>
+            <linea>
+                <id_plato>15</id_plato>
+                <nombre>Cerveza</nombre>
+                <cantidad>3</cantidad>
+                <precio_unitario>3.00</precio_unitario>
+            </linea>
+        </lineas>
+    </pedido>
+
+    <!-- Pedido 004 -->
+    <pedido id="P004">
+        <fecha>2026-04-22</fecha>
+        <hora>14:15</hora>
+        <mesa numero="5"/>
+        <cliente>
+            <id_cliente>4</id_cliente>
+            <nombre>Carmen Díaz</nombre>
+            <telefono>633456789</telefono>
+        </cliente>
+        <empleado>
+            <id_empleado>4</id_empleado>
+            <nombre>Carlos Gómez</nombre>
+            <rol>Camarero</rol>
+        </empleado>
+        <lineas>
+            <linea>
+                <id_plato>1</id_plato>
+                <nombre>Croquetas de jamón</nombre>
+                <cantidad>1</cantidad>
+                <precio_unitario>9.00</precio_unitario>
+            </linea>
+            <linea>
+                <id_plato>6</id_plato>
+                <nombre>Paella Valenciana</nombre>
+                <cantidad>1</cantidad>
+                <precio_unitario>16.00</precio_unitario>
+            </linea>
+            <linea>
+                <id_plato>11</id_plato>
+                <nombre>Flan de caramelo</nombre>
+                <cantidad>2</cantidad>
+                <precio_unitario>4.50</precio_unitario>
+            </linea>
+        </lineas>
+    </pedido>
+
+    <!-- Pedido 005 -->
+    <pedido id="P005">
+        <fecha>2026-04-22</fecha>
+        <hora>20:00</hora>
+        <mesa numero="12"/>
+        <cliente>
+            <id_cliente>5</id_cliente>
+            <nombre>Roberto Martín</nombre>
+            <telefono>644567890</telefono>
+        </cliente>
+        <empleado>
+            <id_empleado>6</id_empleado>
+            <nombre>Pedro Fernández</nombre>
+            <rol>Jefe de sala</rol>
+        </empleado>
+        <lineas>
+            <linea>
+                <id_plato>3</id_plato>
+                <nombre>Jamón ibérico</nombre>
+                <cantidad>1</cantidad>
+                <precio_unitario>22.00</precio_unitario>
+            </linea>
+            <linea>
+                <id_plato>7</id_plato>
+                <nombre>Merluza a la romana</nombre>
+                <cantidad>2</cantidad>
+                <precio_unitario>14.50</precio_unitario>
+            </linea>
+            <linea>
+                <id_plato>10</id_plato>
+                <nombre>Vino tinto reserva</nombre>
+                <cantidad>1</cantidad>
+                <precio_unitario>24.00</precio_unitario>
+            </linea>
+            <linea>
+                <id_plato>13</id_plato>
+                <nombre>Tiramisú</nombre>
+                <cantidad>2</cantidad>
+                <precio_unitario>6.00</precio_unitario>
+            </linea>
+        </lineas>
+    </pedido>
+
+    <!-- Pedido 006 -->
+    <pedido id="P006">
+        <fecha>2026-04-23</fecha>
+        <hora>12:45</hora>
+        <mesa numero="2"/>
+        <cliente>
+            <id_cliente>6</id_cliente>
+            <nombre>Isabel García</nombre>
+            <telefono>655678901</telefono>
+        </cliente>
+        <empleado>
+            <id_empleado>5</id_empleado>
+            <nombre>María Torres</nombre>
+            <rol>Camarero</rol>
+        </empleado>
+        <lineas>
+            <linea>
+                <id_plato>4</id_plato>
+                <nombre>Patatas bravas</nombre>
+                <cantidad>1</cantidad>
+                <precio_unitario>7.00</precio_unitario>
+            </linea>
+            <linea>
+                <id_plato>8</id_plato>
+                <nombre>Hamburguesa completa</nombre>
+                <cantidad>1</cantidad>
+                <precio_unitario>12.00</precio_unitario>
+            </linea>
+            <linea>
+                <id_plato>14</id_plato>
+                <nombre>Refresco</nombre>
+                <cantidad>2</cantidad>
+                <precio_unitario>2.50</precio_unitario>
+            </linea>
+        </lineas>
+    </pedido>
+
+    <!-- Resumen -->
+    <resumen>
+        <total_pedidos>6</total_pedidos>
+        <fecha_inicio>2026-04-21</fecha_inicio>
+        <fecha_fin>2026-04-23</fecha_fin>
+        <ingresos_totales>226.90</ingresos_totales>
+        <ticket_medio>37.82</ticket_medio>
+        <pedidos_dia>
+            <dia fecha="2026-04-21" pedidos="2"/>
+            <dia fecha="2026-04-22" pedidos="2"/>
+            <dia fecha="2026-04-23" pedidos="2"/>
+        </pedidos_dia>
+    </resumen>
+</pedidos>
+
